@@ -36,7 +36,6 @@ This project is a research-based threat intelligence report prepared as a simula
 ## Files
 
 - `Cybersecurity_Threat_Report_Task1_G_Sai_Saran.pdf` — final seven-page report.
-- `Cybersecurity_Threat_Report_Task1_G_Sai_Saran.docx` — editable Word version.
 
 ## Sources and research approach
 
