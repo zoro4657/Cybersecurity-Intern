@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Fri Jan  1 12:11:24 2027 as: /usr/lib/nmap/nmap -sn -oN /home/kali/Projects/Task3/scans/host-discovery.txt 192.168.56.0/24
+Nmap scan report for 192.168.56.1
+Host is up (0.00080s latency).
+MAC Address: 0A:00:27:00:00:07 (Unknown)
+Nmap scan report for 192.168.56.100
+Host is up (0.0011s latency).
+MAC Address: 08:00:27:31:BC:B6 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.56.102
+Host is up.
+# Nmap done at Fri Jan  1 12:11:27 2027 -- 256 IP addresses (3 hosts up) scanned in 2.95 seconds
